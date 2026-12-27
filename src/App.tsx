@@ -169,7 +169,7 @@ export default function App() {
                 Nirjhar Sarkar
               </h1>
               <p className="text-sm sm:text-base font-bold text-slate-600 mt-1">
-                Distributed Systems Hacker • Go & AI Control Planes
+                Support Engineer • Go, Integrations & AI Tooling
               </p>
             </div>
           </div>
@@ -224,7 +224,7 @@ export default function App() {
                 Writing high-throughput backends with the chaotic passion of Mio!
               </h2>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed font-medium">
-                When I'm not architecting event-driven microservices in <strong>Go</strong> or fine-tuning <strong>AI agent control planes</strong>, I build ultra-performant tools, design P2P distributed file layers, and craft reactive TypeScript applications.
+                I work as a Support Engineer at <strong>Zenith Partners Inc.</strong>, using Go, Redis and New Relic, working with an Elixir geolocation service, and contributing to backend integrations. My personal projects include AI developer tooling, P2P storage and TypeScript applications.
               </p>
 
               <div className="flex flex-wrap gap-2 pt-2">
@@ -499,7 +499,7 @@ export default function App() {
               <GithubIcon />
             </a>
             <a 
-              href="https://www.linkedin.com/in/nirjhar-sarkar/" 
+              href="https://www.linkedin.com/in/nirjhar-sarkar7980/" 
               target="_blank" 
               rel="noreferrer" 
               className="manga-btn p-2.5 bg-sky-100 hover:bg-sky-200 rounded-xl text-sky-800 inline-block cursor-pointer focus:outline-hidden focus:ring-2 focus:ring-slate-900"

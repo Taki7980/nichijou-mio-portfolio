@@ -12,22 +12,11 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    title: 'RevenueOS Backend',
-    badge: 'Fintech Engine',
-    badgeColor: 'bg-emerald-300 text-emerald-950',
-    tagline: 'Multi-Tenant B2B Revenue Quotation Engine & Idempotent Ledger in Go',
-    description: 'Production-grade B2B quotation agent in Go with PostgreSQL. Features WorkOS JWT/JWKS auth, row-level security, transactional outbox with SKIP LOCKED, integer minor-unit money math, micro-benchmarks (~1.5M ops/sec), and Stripe webhook processing.',
-    tags: ['Go', 'PostgreSQL', 'Docker', 'Idempotency', 'Stripe', 'WorkOS'],
-    githubUrl: 'https://github.com/Taki7980/RevenueOS-backend',
-    isPrivate: false,
-    sfx: 'バーン'
-  },
-  {
     title: 'AI Workflow V3',
     badge: 'Agent Core',
     badgeColor: 'bg-amber-300 text-amber-950',
     tagline: 'Deterministic AI Agent Control Plane & Multi-Repo Indexer in Go',
-    description: 'Go-first orchestration platform with multi-repo code-review-graph indexing. Escalates model capability instead of bloating prompt tokens. Uses structural symbol intelligence to eliminate file dumping with native MCP servers and deterministic loops.',
+    description: 'Go-first local coding-agent tool that indexes code, selects relevant evidence, runs verification commands, and stores proven fixes. Bundled selector benchmark reduced estimated retrieval context by 51.7% while retaining 100% Recall@5 on the fixture.',
     tags: ['Go', 'MCP Protocol', 'AST Indexing', 'Multi-Agent', 'CLI'],
     githubUrl: 'https://github.com/Taki7980/Ai-workflow-V3',
     isPrivate: false,
@@ -37,8 +26,8 @@ export const PROJECTS: Project[] = [
     title: 'Context Bridge',
     badge: 'Privacy Extension',
     badgeColor: 'bg-rose-300 text-rose-950',
-    tagline: 'Zero-Leak Ephemeral Memory Bridge & Context Optimizer for AI',
-    description: 'Sanitizes developer context before it hits third-party LLMs. Achieves 63.9% median token reduction while maintaining 100% core entity retention. Filters credentials and exports structured context via Chrome MV3 and native messaging.',
+    tagline: 'Local-First Context Bridge & Context Optimizer for AI',
+    description: 'Local-first Chrome MV3 side panel for moving reviewable context between AI assistants. In 20 synthetic fixtures, structured character count fell by 64% at the median with all labeled critical facts retained. Scans for sensitive patterns before explicit export; detection does not guarantee every secret is found.',
     tags: ['TypeScript', 'Chrome MV3', 'Security', 'Privacy', 'Compression'],
     githubUrl: 'https://github.com/Taki7980/Context-Bridge',
     isPrivate: false,
@@ -49,22 +38,11 @@ export const PROJECTS: Project[] = [
     badge: 'P2P Network',
     badgeColor: 'bg-sky-300 text-sky-950',
     tagline: 'Decentralized Content-Addressed Storage System in Go',
-    description: 'Peer-to-peer storage cluster built from scratch in Go. Implements custom TCP framing, peer handshakes, CAS SHA-256 routing, streaming AES-256-GCM encryption at rest, and full ReadStream/Delete primitives without third-party frameworks.',
+    description: 'Peer-to-peer storage cluster built from scratch in Go. Implements custom TCP framing, peer handshakes, content-addressed SHA-1 path sharding, streaming AES-256-GCM encryption at rest, and full ReadStream/Delete primitives without third-party frameworks.',
     tags: ['Go', 'P2P', 'TCP Sockets', 'CAS', 'Crypto', 'AES-256'],
     githubUrl: 'https://github.com/Taki7980/distributed-file-storage',
     isPrivate: false,
     sfx: 'ゴゴゴ'
-  },
-  {
-    title: 'AI PRD Generator',
-    badge: 'Productivity',
-    badgeColor: 'bg-purple-300 text-purple-950',
-    tagline: 'Multi-Model Engineering Requirements Workbench with RICE Scoring',
-    description: 'Converts unstructured product concepts into production PRDs with edge cases and RICE scoring. Features multi-model ensemble orchestration across Claude, GPT-4o, and Gemini with Zod schema validation and token-optimized Caveman mode.',
-    tags: ['TypeScript', 'Next.js', 'PostgreSQL', 'Zod', 'RICE Scoring'],
-    githubUrl: 'https://github.com/Taki7980/PRD_Generator',
-    isPrivate: false,
-    sfx: 'シャキーン'
   },
   {
     title: 'AI Workflow Control Plane V2',
@@ -78,39 +56,6 @@ export const PROJECTS: Project[] = [
     sfx: 'バーン'
   },
   {
-    title: 'Dripper Backend',
-    badge: 'High-Scale Backend',
-    badgeColor: 'bg-indigo-300 text-indigo-950',
-    tagline: 'High-Throughput Subscription Billing & Garment Queue Pipeline',
-    description: 'Hono and TypeScript event-driven backend for automated garment distribution. Features BullMQ queue workers, PostgreSQL with Drizzle ORM, HMAC webhook validation, and Docker Compose orchestration.',
-    tags: ['TypeScript', 'Hono', 'BullMQ', 'PostgreSQL', 'Redis', 'Docker'],
-    githubUrl: 'https://github.com/Taki7980/Dripper-backend',
-    isPrivate: false,
-    sfx: 'ドドド'
-  },
-  {
-    title: 'askDocRAG',
-    badge: 'Edge RAG',
-    badgeColor: 'bg-teal-300 text-teal-950',
-    tagline: 'Edge AI Document Intelligence Engine with SQLite Vector Search',
-    description: 'High-performance local document intelligence and RAG engine built on Next.js and sqlite-vec. Features in-process vector cosine similarity searches, zero-telemetry local Ollama embedding pipelines, and automated retrieval evaluation.',
-    tags: ['TypeScript', 'Next.js', 'SQLite', 'sqlite-vec', 'RAG', 'Ollama'],
-    githubUrl: 'https://github.com/Taki7980/askDocRAG',
-    isPrivate: false,
-    sfx: 'ピカーン'
-  },
-  {
-    title: 'RevenueOS Admin Panel',
-    badge: 'Frontend Ops',
-    badgeColor: 'bg-pink-300 text-pink-950',
-    tagline: 'Enterprise Billing & Operations Console with Radix UI',
-    description: 'Production React 18 and Vite dashboard for subscription billing observability. Features TanStack Query cache management, accessible Radix UI design systems, interactive enterprise quote configurator, and 70 Vitest unit tests.',
-    tags: ['React 18', 'TypeScript', 'Vite', 'Radix UI', 'Vitest', 'Tailwind'],
-    githubUrl: 'https://github.com/Taki7980/revenueOS-admin-panel',
-    isPrivate: false,
-    sfx: 'シャキーン'
-  },
-  {
     title: 'healthOS',
     badge: 'Logistics Engine',
     badgeColor: 'bg-amber-300 text-amber-950',
@@ -120,6 +65,67 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/Taki7980/healthOS',
     isPrivate: false,
     sfx: 'バーン'
+  },
+  {
+    title: 'Imaginary',
+    badge: 'Full Stack',
+    badgeColor: 'bg-pink-300 text-pink-950',
+    tagline: 'Next.js Application with Stripe Checkout Webhooks',
+    description: 'Next.js web application with a server-side Stripe webhook route that verifies event signatures and records completed purchases and credits.',
+    tags: ['TypeScript', 'Next.js', 'Stripe', 'API'],
+    githubUrl: 'https://github.com/Taki7980/Imaginary',
+    isPrivate: false,
+    sfx: 'ピカーン'
+  },
+  {
+    title: 'RevenueOS Backend',
+    badge: 'Fintech Engine',
+    badgeColor: 'bg-emerald-300 text-emerald-950',
+    tagline: 'Multi-Tenant B2B Revenue Quotation Engine & Idempotent Ledger in Go',
+    description: 'Production-grade B2B quotation agent in Go with PostgreSQL. Features WorkOS JWT/JWKS auth, row-level security, transactional outbox with SKIP LOCKED, integer minor-unit money math, micro-benchmarks (~1.5M ops/sec), and Stripe webhook processing.',
+    tags: ['Go', 'PostgreSQL', 'Docker', 'Idempotency', 'Stripe', 'WorkOS'],
+    isPrivate: true,
+    sfx: 'バーン'
+  },
+  {
+    title: 'AI PRD Generator',
+    badge: 'Productivity',
+    badgeColor: 'bg-purple-300 text-purple-950',
+    tagline: 'Multi-Model Engineering Requirements Workbench with RICE Scoring',
+    description: 'Converts unstructured product concepts into production PRDs with edge cases and RICE scoring. Features multi-model ensemble orchestration across Claude, GPT-4o, and Gemini with Zod schema validation and token-optimized Caveman mode.',
+    tags: ['TypeScript', 'Next.js', 'PostgreSQL', 'Zod', 'RICE Scoring'],
+    isPrivate: true,
+    sfx: 'シャキーン'
+  },
+  {
+    title: 'Dripper Backend',
+    badge: 'High-Scale Backend',
+    badgeColor: 'bg-indigo-300 text-indigo-950',
+    tagline: 'High-Throughput Subscription Billing & Garment Queue Pipeline',
+    description: 'Hono and TypeScript event-driven backend for automated garment distribution. Features BullMQ queue workers, PostgreSQL with Drizzle ORM, HMAC webhook validation, and Docker Compose orchestration.',
+    tags: ['TypeScript', 'Hono', 'BullMQ', 'PostgreSQL', 'Redis', 'Docker'],
+    isPrivate: true,
+    sfx: 'ドドド'
+  },
+  {
+    title: 'askDocRAG',
+    badge: 'Edge RAG',
+    badgeColor: 'bg-teal-300 text-teal-950',
+    tagline: 'Edge AI Document Intelligence Engine with SQLite Vector Search',
+    description: 'High-performance local document intelligence and RAG engine built on Next.js and sqlite-vec. Features in-process vector cosine similarity searches, zero-telemetry local Ollama embedding pipelines, and automated retrieval evaluation.',
+    tags: ['TypeScript', 'Next.js', 'SQLite', 'sqlite-vec', 'RAG', 'Ollama'],
+    isPrivate: true,
+    sfx: 'ピカーン'
+  },
+  {
+    title: 'RevenueOS Admin Panel',
+    badge: 'Frontend Ops',
+    badgeColor: 'bg-pink-300 text-pink-950',
+    tagline: 'Enterprise Billing & Operations Console with Radix UI',
+    description: 'Production React 18 and Vite dashboard for subscription billing observability. Features TanStack Query cache management, accessible Radix UI design systems, interactive enterprise quote configurator, and 70 Vitest unit tests.',
+    tags: ['React 18', 'TypeScript', 'Vite', 'Radix UI', 'Vitest', 'Tailwind'],
+    isPrivate: true,
+    sfx: 'シャキーン'
   }
 ];
 
@@ -140,8 +146,8 @@ export const ESSAYS: Essay[] = [
   {
     title: 'Designing Content-Addressed Storage from Sockets to Disk',
     date: 'Sep 2026',
-    summary: 'A deep-dive into TCP framing, SHA-256 CAS routing, and p2p handshakes without third-party frameworks.',
-    content: 'Building a distributed peer-to-peer storage engine from scratch forces you to understand every layer of the network stack. Instead of relying on libp2p, we implemented raw TCP socket framing with explicit byte lengths, handshakes with cryptographic identity verification, and content-addressed storage where file paths are derived strictly from SHA-256 digests. This guarantees deduplication across the entire cluster by design.'
+    summary: 'A deep-dive into TCP framing, SHA-1 path sharding, and p2p handshakes without third-party frameworks.',
+    content: 'Building a distributed peer-to-peer storage engine from scratch forces you to understand every layer of the network stack. Instead of relying on libp2p, we implemented raw TCP socket framing with explicit byte lengths, handshakes with cryptographic identity verification, and content-addressed file storage with SHA-1 path sharding. Replicated files are encrypted with AES-256-GCM and authenticated on retrieval.'
   },
   {
     title: 'The Token Optimization Playbook for High-Efficiency Agents',
